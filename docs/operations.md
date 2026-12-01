@@ -158,11 +158,10 @@ environment at its own project.
 | `deploy-dev.yml` | Automatically after `release.yml` succeeded for a `v*` tag, so the images and the GitHub release exist before the deployment starts. Manually with a version such as `0.1.0`. | `mstudio-dev` |
 | `deploy-production.yml` | Manually only, *Actions → Deploy production → Run workflow* with a version such as `0.1.0`. A version containing `-` is rejected. | `mstudio` |
 
-Both call `deploy.yml`, which holds the steps and takes the tag, the environment, the
-name suffix of the marketplace entry and `allow_prerelease` as inputs. Only the
-development installation sets `allow_prerelease`, so a tag with a `-` fails in the first
-step of every other deployment, whatever triggered it. The development installation also
-gets `EXTENSION_NAME_SUFFIX=" (DEV)"`, so both entries are distinguishable in mStudio.
+Both call `deploy.yml`, which holds the steps and takes the tag, the environment and
+`allow_prerelease` as inputs. Only the development installation sets
+`allow_prerelease`, so a tag with a `-` fails in the first step of every other
+deployment, whatever triggered it.
 
 `workflow_run` only fires for workflows on the default branch, so `deploy-dev.yml` reacts
 to a release only once it is merged into `main`. A tag cut from a branch before that is
@@ -172,13 +171,14 @@ built and released, but nothing deploys it.
 images and the builder image, so a deployment pins all four to the same release. `postgres` is excluded from the
 restart (`skip_recreation`); the extension runs its migrations on start.
 
-After the stack the job `metadata` runs `pnpm run extension:sync` and writes the
-marketplace texts, the logo and the fragment properties from
-`deploy/mstudio/extension.yaml` into mStudio
-([mstudio-setup.md](mstudio-setup.md#marketplace-entry-and-frontend-fragment)). Changes
-made in mStudio are overwritten on the next deployment; scopes and webhook URLs are
-untouched. For a published extension a changed text can trigger another review by
-mittwald.
+The deployment does not touch the marketplace entry. The token in the environment is
+scoped to the project and cannot write the contributor's extension, so the marketplace
+texts, the logo and the fragment properties from `deploy/mstudio/extension.yaml` are
+written from a local machine with `pnpm run extension:sync` and a user token
+([mstudio-setup.md](mstudio-setup.md#marketplace-entry-and-frontend-fragment)). Run it
+after a change to that file, once per installation. Changes made in mStudio are
+overwritten; scopes and webhook URLs are untouched. For a published extension a changed
+text can trigger another review by mittwald.
 
 ### One-time setup
 
@@ -188,8 +188,7 @@ mittwald.
    | Name | Kind | Source |
    |---|---|---|
    | `MITTWALD_STACK_ID` | secret | An empty stack created in the target project in mStudio (*Container → Stacks → Create*) |
-   | `MITTWALD_API_TOKEN` | secret | mStudio, *User → API tokens*, needs access to the project and to the extension |
-   | `MITTWALD_CONTRIBUTOR_ID` | secret | Contributor of the extension, in mStudio under *Organization → Development* |
+   | `MITTWALD_API_TOKEN` | secret | Project API token of the target project (*Project → Settings → API tokens*, with write access). It only updates the stack. |
    | `EXTENSION_ID`, `EXTENSION_SECRET` | secret | Extension registration ([mstudio-setup.md](mstudio-setup.md)) |
    | `ENCRYPTION_MASTER_PASSWORD`, `ENCRYPTION_SALT` | secret | `pnpm run init:encryption` prints suitable values. Changing them later makes the stored instance secrets unreadable, so the cleanup after an uninstall stops working. |
    | `POSTGRES_PASSWORD` | secret | Any strong value. Used by both services. |

@@ -7,24 +7,24 @@
     }
   },
   "gitlab": {
-    "version": "19.5.3",
+    "version": "19.6.1",
     "sha256": {
-      "amd64": "cd586a217b0ba4d339b3f3d645b84f8f5e1cc711e73148c30a3eec0f8c78378b",
-      "arm64": "a03646eb5166a6035303d7bd1b3f8f76f55461cc7f1233bf8203539c7d7e8697"
+      "amd64": "9a2c76ff287ce55466fdbc2590fea700ac822515556c2fc6fbda8749eefe2fc0",
+      "arm64": "88b5176b508414d8f4c62b9f121b99eae4ea817c7aa564d6767305262c896367"
     }
   },
   "forgejo": {
-    "version": "13.2.1",
+    "version": "13.3.0",
     "sha256": {
-      "amd64": "bb369fe1ecb50fdc983c0b1d993f19b0920df6e5864511892b3cdbf16d858b34",
-      "arm64": "eeddb7902f79abe488972f4189fbe3ea02762ee827d1b406b469420bf0d62dd9"
+      "amd64": "29c95bf65db9444abdd08851c46c26fd81fc6849033d2b055cadcedb1014c5de",
+      "arm64": "ab81eb1bf3e473b7c18be44810e1ff4d73467f93d181754dcab20bd495152a6d"
     }
   },
   "node": {
-    "version": "24.22.3",
+    "version": "24.23.0",
     "sha256": {
-      "amd64": "4f2b175a6d53a5c617a80dba2676238a0688cef28c6da4eba35c7d844e66fcfb",
-      "arm64": "6e51a2ada00f0011cc266f65d98922b403d7ad88f809ca2aa615a5fe1ce6e86c"
+      "amd64": "2fc22187ff0f84142061112bb34fa8e1f5161172f0735b8aa98ba45917fa2369",
+      "arm64": "2887a787e600588c0bac69748f8544b5627aff1e6957634225e6f59940297d7b"
     }
   },
   "crane": {
@@ -35,17 +35,17 @@
     }
   },
   "dockerCli": {
-    "version": "29.9.3",
+    "version": "29.10.1",
     "sha256": {
-      "amd64": "3fb5d1f13014c18cc54945bc177c58a9056a482dada031e17d12cf2e6922c973",
-      "arm64": "1b27fd739378ef938401e81ce5afb73b7ad7432d4f598814a9ff5f826bb464d2"
+      "amd64": "061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962",
+      "arm64": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e"
     }
   },
   "dockerCompose": {
-    "version": "v5.7.1",
+    "version": "v5.8.1",
     "sha256": {
-      "amd64": "af426722a8af5de812fcee30cc1c39f0639f5f723cbadefb25e5d4db054064cf",
-      "arm64": "f2f49f903240895fa764c0dca3a14548b754ad9426f6b609ccaf55ec5a3aa2a5"
+      "amd64": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359",
+      "arm64": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
     }
   }
 }

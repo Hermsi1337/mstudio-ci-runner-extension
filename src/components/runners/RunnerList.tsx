@@ -46,9 +46,9 @@ const providerInitials: Record<Provider, string> = {
 };
 
 const providerColors = {
-    github: "violet",
-    gitlab: "teal",
-    forgejo: "lilac",
+    github: "lilac",
+    gitlab: "sage",
+    forgejo: "salmon",
 } as const satisfies Record<Provider, string>;
 
 type ProviderFilter = Provider | "all";
@@ -256,7 +256,7 @@ const RunnerRow = ({
                 )}
                 <StatusBadge status={runner.status} />
                 {runner.ephemeral && (
-                    <Badge color="violet">{t("runners.ephemeral")}</Badge>
+                    <Badge color="lilac">{t("runners.ephemeral")}</Badge>
                 )}
                 {runner.updateAvailable && (
                     <Badge color="blue">
