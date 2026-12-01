@@ -189,14 +189,14 @@ had slipped out of the layout.
 - `Text` has no `color` prop in this project. Flow's `color="light"` is white text
   for dark backgrounds and disappears on cards. Secondary information goes into a
   subtitle, a `LabeledValue` or a `FieldDescription`.
-- Badges: `green` running, `blue` in progress, `orange` degraded, `red` error,
-  `neutral` stopped, `violet` mode flags (ephemeral), `blue` update hints, `neutral`
+- Badges: `success` running, `blue` in progress, `warning` degraded, `danger` error,
+  `neutral` stopped, `lilac` mode flags (ephemeral), `blue` update hints, `neutral`
   job features. A feature with a value is a scoped badge (`Label` plus `Text`, for
   example "Cache | 10 GB", "Directories | 2"). Only switched on features get a badge,
   a list only with at least one entry, "None" stands in for an empty set.
 - `AccentBox` colors carry meaning or stay `neutral`. Three tiles side by side are
   all `neutral`; icon and heading tell them apart.
-- Avatars: color encodes the provider (GitHub violet, GitLab teal, Forgejo lilac). Do not encode
+- Avatars: color encodes the provider (GitHub lilac, GitLab sage, Forgejo salmon). Do not encode
   status in the avatar, the badge does that.
 - Icons come from Flow (`IconSettings`, `IconDelete`, ...), no emoji. The only custom
   SVGs are the logo in `BrandHeader.tsx` and the provider logos in `provider-logos.ts`,

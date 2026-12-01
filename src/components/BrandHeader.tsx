@@ -58,14 +58,15 @@ const ChangelogAction = () => {
 /**
  * The logo is inlined as a data URI because the remote UI renders inside
  * mStudio, where relative asset URLs would point at the wrong host. The
- * background uses Flow's navy token, which adapts to the light and the dark
- * theme of mStudio.
+ * background uses Flow's navy gradient, which adapts to the light and the
+ * dark theme of mStudio; the content keeps the AccentBox default dark color,
+ * which swaps with the theme as well.
  */
 export const BrandHeader = () => {
     const t = useTranslation();
     return (
         <LayoutCard>
-            <AccentBox backgroundColor="gradient">
+            <AccentBox backgroundColor="gradient-navy">
                 <Flex
                     align="center"
                     gap="l"

@@ -56,9 +56,9 @@ second registration that every release is deployed into before production
 ([operations.md](operations.md#deployment-to-mittwald-container-hosting)). It is created
 exactly like the one above, with its own project, its own stack, its own domain and its
 own secret, and its ids go into the GitHub environment `mstudio-dev`. Both entries sit in
-the same organization, so the development one carries the suffix `(DEV)` in its name,
-which `deploy-dev.yml` passes to `extension:sync` as `EXTENSION_NAME_SUFFIX`. Install it
-in a project of your own, never publish it.
+the same organization, so the development one carries the suffix `(DEV)` in its name:
+sync it with `EXTENSION_NAME_SUFFIX=" (DEV)"`. Install it in a project of your own,
+never publish it.
 
 ## Tokens
 
@@ -104,15 +104,18 @@ No user token and no extension secret reach a container. Details in
 
 Name, tags, support address, subtitle, descriptions, logo, fragment icon and fragment
 title live in `deploy/mstudio/extension.yaml`. The extension form in mStudio offers some
-of them and the fragment properties not at all, so the repository is the source and the
-deployment writes them back ([operations.md](operations.md#deployment-to-mittwald-container-hosting)).
-
-Manually:
+of them and the fragment properties not at all, so the repository is the source and
+`extension:sync` writes them back. The deployment does not run it, because its project
+token cannot write the extension
+([operations.md](operations.md#deployment-to-mittwald-container-hosting)). Run it locally
+with a user API token after every change to the file, once per installation:
 
 ```bash
 MITTWALD_API_TOKEN=... MITTWALD_CONTRIBUTOR_ID=... MITTWALD_EXTENSION_ID=... \
   pnpm run extension:sync
 ```
+
+For the development installation add `EXTENSION_NAME_SUFFIX=" (DEV)"`.
 
 What the script does not touch: scopes and webhook URLs. A new scope makes every
 installation consent again, and the webhook URL belongs to the deployment, not to the

@@ -2,16 +2,16 @@ import { Badge } from "@mittwald/flow-remote-react-components";
 import type { RunnerStatus } from "@/generated/extension-api";
 import { useTranslation } from "@/i18n/react.tsx";
 
-type BadgeColor = "green" | "orange" | "red" | "neutral" | "blue";
+type BadgeColor = "success" | "warning" | "danger" | "neutral" | "blue";
 
 const colors: Partial<Record<RunnerStatus, BadgeColor>> = {
-    running: "green",
+    running: "success",
     starting: "blue",
     creating: "blue",
-    stopping: "orange",
+    stopping: "warning",
     stopped: "neutral",
-    error: "red",
-    missing: "orange",
+    error: "danger",
+    missing: "warning",
 };
 
 export const StatusBadge = ({ status }: { status: RunnerStatus }) => {

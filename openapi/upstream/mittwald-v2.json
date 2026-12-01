@@ -1410,6 +1410,7 @@
                   },
                   "description": {
                     "example": "i am a cronjob",
+                    "maxLength": 80,
                     "type": "string"
                   },
                   "destination": {
@@ -1424,6 +1425,7 @@
                     ]
                   },
                   "email": {
+                    "description": "Notification address for failed executions. A new address only receives notifications after it was confirmed: it gets a verification mail and is returned as `notificationEmailVerification` until then, while the confirmed address keeps receiving them. Sending the confirmed or the pending address again changes nothing (the confirmed one withdraws a pending address); an empty string removes both. An address gets at most one verification mail per 10 minutes, across all cronjobs; a later one is sent when that time is over.",
                     "format": "email",
                     "type": "string"
                   },
@@ -2422,6 +2424,7 @@
           },
           "description": {
             "example": "i am a cronjob",
+            "maxLength": 80,
             "type": "string"
           },
           "destination": {
@@ -2436,6 +2439,7 @@
             ]
           },
           "email": {
+            "description": "Notification address for failed executions. It only receives notifications after it was confirmed with the link in the verification mail; until then it is returned as `notificationEmailVerification`.",
             "format": "email",
             "type": "string"
           },
@@ -2513,6 +2517,7 @@
             ]
           },
           "email": {
+            "description": "Confirmed address that receives failure notifications.",
             "format": "email",
             "type": "string"
           },
@@ -2534,6 +2539,9 @@
           "nextExecutionTime": {
             "format": "date-time",
             "type": "string"
+          },
+          "notificationEmailVerification": {
+            "$ref": "#/components/schemas/de.mittwald.v1.cronjob.NotificationEmailVerification"
           },
           "projectId": {
             "format": "uuid",
@@ -2589,7 +2597,64 @@
         "type": "string"
       },
       "de.mittwald.v1.cronjob.CronjobUrl": {
+        "description": "The URL is called with curl. All options are off by default, which is a plain `curl <url>`. An update replaces the whole destination, so options that are not sent are switched off.",
         "properties": {
+          "failOnHttpError": {
+            "default": false,
+            "description": "Mark the execution as failed on HTTP status codes from 400 on; the response body stays in the log (`--fail-with-body`).",
+            "type": "boolean"
+          },
+          "followRedirects": {
+            "default": false,
+            "description": "Follow up to 10 redirects as the HTTP specification says, only to https (`--follow --max-redirs 10 --proto-redir =https`). Custom headers are sent to every redirect target, also on other hosts; only `Authorization` and `Cookie` are dropped there.",
+            "type": "boolean"
+          },
+          "headers": {
+            "description": "Additional request headers (`--header \"<name>: <value>\"`). Values are returned by the API to everyone who can read the cronjob. With `followRedirects`, headers are also sent to redirect targets on other hosts, except `Authorization` and `Cookie`.",
+            "items": {
+              "properties": {
+                "name": {
+                  "example": "X-Cron-Source",
+                  "maxLength": 256,
+                  "pattern": "^[!#$%&'*+.^_`|~0-9A-Za-z-]+$",
+                  "type": "string"
+                },
+                "value": {
+                  "example": "nightly",
+                  "maxLength": 4096,
+                  "minLength": 1,
+                  "pattern": "\\S",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "value"
+              ],
+              "type": "object"
+            },
+            "maxItems": 20,
+            "type": "array"
+          },
+          "hideProgress": {
+            "default": false,
+            "description": "Keep the progress meter out of the execution log; errors are still logged (`--silent --show-error`).",
+            "type": "boolean"
+          },
+          "method": {
+            "default": "GET",
+            "description": "HTTP method. POST is sent without body (`--data \"\"`); redirects with 301, 302 and 303 continue with GET.",
+            "enum": [
+              "GET",
+              "POST"
+            ],
+            "type": "string"
+          },
+          "showResponseHeaders": {
+            "default": false,
+            "description": "Write the response headers of every response, redirects included, into the execution log (`--show-headers`).",
+            "type": "boolean"
+          },
           "url": {
             "example": "https://mydomain.com",
             "type": "string"
@@ -3006,6 +3071,34 @@
           "status",
           "successful",
           "cronjobId"
+        ],
+        "type": "object"
+      },
+      "de.mittwald.v1.cronjob.NotificationEmailVerification": {
+        "description": "A notification email that waits for confirmation by the link in the verification mail. It receives no notifications until it is confirmed.",
+        "properties": {
+          "email": {
+            "format": "email",
+            "type": "string"
+          },
+          "expiresAt": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "status": {
+            "description": "sending: the verification mail is not sent yet; pending: waits for confirmation; expired: the link expired, request a new mail; failed: the verification mail could not be delivered, check the address or request a new mail.",
+            "enum": [
+              "sending",
+              "pending",
+              "expired",
+              "failed"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "email",
+          "status"
         ],
         "type": "object"
       },

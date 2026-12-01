@@ -3,7 +3,9 @@ name: Deploy
 # Deploys one tag into one mStudio installation. Called by deploy-dev.yml
 # (automatic after a release) and deploy-production.yml (manual). Everything
 # that differs between the two lives in the GitHub environment: extension id
-# and secret, stack id, API token, database password.
+# and secret, stack id, project API token, database password. The marketplace
+# entry is synced by hand (pnpm run extension:sync), because a project-scoped
+# token cannot write the contributor's extension.
 
 on:
   workflow_call:
@@ -15,11 +17,6 @@ on:
       environment:
         description: "GitHub environment holding the secrets of the installation"
         required: true
-        type: string
-      name_suffix:
-        description: "Appended to the extension name in the marketplace entry"
-        required: false
-        default: ""
         type: string
       allow_prerelease:
         description: "Whether this installation accepts tags like v1.2.3-beta.1"
@@ -71,29 +68,3 @@ jobs:
           stack_id: ${{ secrets.MITTWALD_STACK_ID }}
           stack_file: deploy/mstudio/stack.yaml
           skip_recreation: postgres
-
-  # Marketplace texts, logo and the fragment properties live in the repository,
-  # so every deployment writes them into mStudio again.
-  metadata:
-    needs: deploy
-    runs-on: ubuntu-latest
-    environment: ${{ inputs.environment }}
-    concurrency:
-      group: deploy-metadata-${{ inputs.environment }}
-      cancel-in-progress: false
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ inputs.ref }}
-      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 26
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm run extension:sync
-        env:
-          MITTWALD_API_TOKEN: ${{ secrets.MITTWALD_API_TOKEN }}
-          MITTWALD_CONTRIBUTOR_ID: ${{ secrets.MITTWALD_CONTRIBUTOR_ID }}
-          MITTWALD_EXTENSION_ID: ${{ secrets.EXTENSION_ID }}
-          EXTENSION_NAME_SUFFIX: ${{ inputs.name_suffix }}
