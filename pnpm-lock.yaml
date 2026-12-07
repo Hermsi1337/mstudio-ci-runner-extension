@@ -186,20 +186,20 @@ importers:
   .:
     dependencies:
       '@mittwald/api-client':
-        specifier: ^4.537.0
-        version: 4.537.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
+        specifier: ^4.546.0
+        version: 4.546.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
       '@mittwald/ext-bridge':
-        specifier: 1.7.4
-        version: 1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.8.0
+        version: 1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@mittwald/flow-react-components':
-        specifier: 1.7.4
-        version: 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+        specifier: 1.8.0
+        version: 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       '@mittwald/flow-remote-react-components':
-        specifier: 1.7.4
-        version: 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+        specifier: 1.8.0
+        version: 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       '@mittwald/mstudio-ext-react-components':
-        specifier: 1.7.4
-        version: 1.7.4(@mittwald/flow-remote-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
+        specifier: 1.8.0
+        version: 1.8.0(@mittwald/flow-remote-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
       '@mittwald/react-ghostmaker':
         specifier: ^1.6.0
         version: 1.6.0(@tanstack/react-query@5.108.4(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
@@ -1186,8 +1186,8 @@ packages:
   '@marijn/find-cluster-break@1.0.4':
     resolution: {integrity: sha512-Wy0V7+SGUjnF9/TkiM1hKVDPj7jKXduPNboMVtHTA8dySMURWqfg/JZ9E2Sq8JgSJmkl7k7Qe9FLeMSrSraWmQ==}
 
-  '@mittwald/api-client-commons@4.537.0':
-    resolution: {integrity: sha512-dfFNjXaVgXbm5IMH6nJMlB20Y9eWFrtT1sPMNuuYO4DJ3BViLghjL00JAGKCCVfCRJHlvziDndMzzeaOdY6gow==}
+  '@mittwald/api-client-commons@4.546.0':
+    resolution: {integrity: sha512-kadqzNxVbeM6NsvcD3vQfS4WO44IfxmhXsVmvCWtkUML7y5vIs8vz0+gDHYz25n1WWMPk3heIxW6ilhv+mUD+w==}
     peerDependencies:
       '@jest/globals': '*'
       '@mittwald/react-use-promise': ^2.6.0 || ^3.0.0 || ^4.0.0
@@ -1197,16 +1197,16 @@ packages:
       '@mittwald/react-use-promise':
         optional: true
 
-  '@mittwald/api-client@4.537.0':
-    resolution: {integrity: sha512-KZPd/28iYL+KExI2qxNMdiq/olPO+5ew9dwBB/npiYy5y+zfXWmA+5kRqIgExdqQYVdlGR5XYulKsvyzC1rz4w==}
+  '@mittwald/api-client@4.546.0':
+    resolution: {integrity: sha512-vv1tIbKaKKRbT+/DPbRiuFUkvpdSweH0CQJdDJdrD9+ovOVzrKAXtOOCtaCogUjV3vLKk6H/DISjZh6bYciJ1w==}
     peerDependencies:
       '@mittwald/react-use-promise': ^2.6.0 || ^3.0.0 || ^4.0.0
     peerDependenciesMeta:
       '@mittwald/react-use-promise':
         optional: true
 
-  '@mittwald/ext-bridge@1.7.4':
-    resolution: {integrity: sha512-tNH4nBRZBduBZVF21dVpiFvu0Ym7bwkaoA6oG6uH1CM1VPM0R5kl8FBb5V7sKUeSC3i8/VKiQySsCzX/Qu8mWw==}
+  '@mittwald/ext-bridge@1.8.0':
+    resolution: {integrity: sha512-KngZrniBGOIkqBNTFbwgeVw7TyM7efj+EkLO3l5pQMGar1VLY5GDpLuOzgAamT+oUbC7/p0k5RYasOiBLszZ3Q==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       i18next: ^26.0.0
@@ -1220,18 +1220,18 @@ packages:
       react-dom:
         optional: true
 
-  '@mittwald/flow-icons@1.7.4':
-    resolution: {integrity: sha512-Fxq81wox34SguQZ8LGeaXj2X3UmBMtHHTEkT1bYn6aELPY6XFOAXBl862E89eQjfjbEgckelE7TdjZmwe1Ugrg==}
+  '@mittwald/flow-icons@1.8.0':
+    resolution: {integrity: sha512-WhPa4fJOkqgN4JmHeeN/bGw571JzRsWLBOLpFCMrUzol4/TzJgBXfURREbBh9ot4FH4mAWOO1IsbCoSwLk0hAg==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       react: ^19.2.0
 
-  '@mittwald/flow-react-components@1.7.4':
-    resolution: {integrity: sha512-TNq3T+oqnWwcNeqYQ00qK1iYQ9tjfdbqFRwe0qAFAsHUCJ7G9y+csk+qiiax2FNbOyqSgiz81AVgQUczMW5sGg==}
+  '@mittwald/flow-react-components@1.8.0':
+    resolution: {integrity: sha512-kc9QKeK3Uh3LqsC9oEkP1PcGdvWrcUoaavEfourXI3dvZGy5gNkPZKVb/GE6q7RuUdH7kSvPWtsZyCcmhCG7vw==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       '@internationalized/date': ^3.12.2
-      '@mittwald/flow-icons-pro': 1.7.4
+      '@mittwald/flow-icons-pro': 1.8.0
       '@mittwald/react-use-promise': ^4.2.2
       next: ^16.2.3
       react: ^19.2.0
@@ -1247,28 +1247,28 @@ packages:
       react-hook-form:
         optional: true
 
-  '@mittwald/flow-remote-core@1.7.4':
-    resolution: {integrity: sha512-9NBc6BiW5hex/GMu3iqJl83VqB2fzK+2Y0oB5uBsKGcvkCATG91OIZARVyG2NSFZoc/yjIdGSh9zxhAcMwAtyg==}
+  '@mittwald/flow-remote-core@1.8.0':
+    resolution: {integrity: sha512-NZYP3CS8jbeEDZ9q6gUUNknKx8tRFfgwV5b+yYFeUrPRb6/N9mxoenTK2pLa4dXcat31Ii/PNAK0UukchUwbiQ==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
-      '@mittwald/ext-bridge': 1.7.4
-      '@mittwald/flow-react-components': 1.7.4
+      '@mittwald/ext-bridge': 1.8.0
+      '@mittwald/flow-react-components': 1.8.0
     peerDependenciesMeta:
       '@mittwald/ext-bridge':
         optional: true
 
-  '@mittwald/flow-remote-elements@1.7.4':
-    resolution: {integrity: sha512-TIpUD58U9VAHimlfDecM6s30qVzJqs2snGADJ4avmufe/0CrzRGNIjswyhM2YdJ9ff5yd7gPYdYAzx151CAq5Q==}
+  '@mittwald/flow-remote-elements@1.8.0':
+    resolution: {integrity: sha512-kKFB+CLjCyL9zbyLhCuo9nK0UB7q3I9CQQYS9U/l5+nINROLlp3wD78Fl3Q5I9ADQQ5WmsrHR4AyAgpLZzPvsQ==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
-      '@mittwald/flow-react-components': 1.7.4
+      '@mittwald/flow-react-components': 1.8.0
 
-  '@mittwald/flow-remote-react-components@1.7.4':
-    resolution: {integrity: sha512-yhJ+6GAjZ7fyIUkpd89YFSo/bp7K87jXYAb542kPma6uRxOzhTAJN2GkAmM/9BHEWf/hSsJvmVEO7fLbhBIQ7A==}
+  '@mittwald/flow-remote-react-components@1.8.0':
+    resolution: {integrity: sha512-akl2bVlKBFIP8ZbD/Eae0nPtmJbCuYWfoNtBu38wm1oWYN/gvoA6UPPafB0gzAur4QldDXiwic7e1QHciQBcTQ==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       '@internationalized/date': ^3.12.2
-      '@mittwald/ext-bridge': 1.7.4
+      '@mittwald/ext-bridge': 1.8.0
       react: ^19.2.0
       react-hook-form: ^7.65.0
     peerDependenciesMeta:
@@ -1279,11 +1279,11 @@ packages:
       react-hook-form:
         optional: true
 
-  '@mittwald/mstudio-ext-react-components@1.7.4':
-    resolution: {integrity: sha512-7CyD+bjYddgQ+ltx67Y3Fa6rcRXGkRJQ82MrTmJdnRjlfUnCchpHT6HqJ7zct0jmzShLevb+B9sLkqS+yDWtIQ==}
+  '@mittwald/mstudio-ext-react-components@1.8.0':
+    resolution: {integrity: sha512-rbUZB1ffBOo2Ttrpc5I8cHTUXrHJ/Jr6COp5NxPpA2Hon1KWgxj85ee3awQuxC3C8MPLJ1jhJExYOYB5qdAgDw==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
-      '@mittwald/flow-remote-react-components': 1.7.4
+      '@mittwald/flow-remote-react-components': 1.8.0
       react: ^19.2.0
 
   '@mittwald/password-tools-js@3.0.0':
@@ -1305,8 +1305,8 @@ packages:
       react:
         optional: true
 
-  '@mittwald/react-tunnel@1.7.4':
-    resolution: {integrity: sha512-UdXd4notLY+Dke/Lis0ziRSAb48YXfnHS47bFZMi0xPzb2bY/CsHxm1bSMF2xCcHlG4yj786ldCexFqBMuQazA==}
+  '@mittwald/react-tunnel@1.8.0':
+    resolution: {integrity: sha512-slYMueB6ivEB2ICjtoHQx5R7qxkjTw0iCIy4xBHjuS/HY8Qdk9tRk4sSwic9WOgMFvr9AtmyKaeKyqOzqisbDw==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       react: ^19.2.0
@@ -5085,7 +5085,7 @@ snapshots:
 
   '@marijn/find-cluster-break@1.0.4': {}
 
-  '@mittwald/api-client-commons@4.537.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)':
+  '@mittwald/api-client-commons@4.546.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
       type-fest: 4.41.0
@@ -5095,9 +5095,9 @@ snapshots:
       - debug
       - supports-color
 
-  '@mittwald/api-client@4.537.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)':
+  '@mittwald/api-client@4.546.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)':
     dependencies:
-      '@mittwald/api-client-commons': 4.537.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
+      '@mittwald/api-client-commons': 4.546.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
       browser-or-node: 3.0.0
     optionalDependencies:
       '@mittwald/react-use-promise': 4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1)
@@ -5106,7 +5106,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@mittwald/react-use-promise': 4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1)
       axios: 1.21.1(debug@4.4.3)
@@ -5120,11 +5120,11 @@ snapshots:
       - debug
       - supports-color
 
-  '@mittwald/flow-icons@1.7.4(react@19.3.1)':
+  '@mittwald/flow-icons@1.8.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
-  '@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
+  '@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/lint': 6.9.7
@@ -5136,9 +5136,9 @@ snapshots:
       '@internationalized/string-compiler': 3.4.1
       '@lezer/common': 1.5.5
       '@lezer/highlight': 1.2.5
-      '@mittwald/flow-icons': 1.7.4(react@19.3.1)
+      '@mittwald/flow-icons': 1.8.0(react@19.3.1)
       '@mittwald/password-tools-js': 3.0.0(debug@4.4.3)
-      '@mittwald/react-tunnel': 1.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@mittwald/react-tunnel': 1.8.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@mittwald/react-use-promise': 4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1)
       '@react-aria/form': 3.2.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-aria/i18n': 3.13.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -5205,11 +5205,11 @@ snapshots:
       - redux
       - supports-color
 
-  '@mittwald/flow-remote-core@1.7.4(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)':
+  '@mittwald/flow-remote-core@1.8.0(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)':
     dependencies:
       '@internationalized/date': 3.12.4
       '@lit-labs/ssr-dom-shim': 1.6.0
-      '@mittwald/flow-react-components': 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+      '@mittwald/flow-react-components': 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       '@mittwald/remote-dom-core': 1.7.0-mittwald.10(@preact/signals-core@1.14.5)
       '@quilted/threads': 3.3.1(@preact/signals-core@1.14.5)
       '@types/invariant': 2.2.37
@@ -5217,15 +5217,15 @@ snapshots:
       remeda: 2.59.0
       zod: 4.6.7
     optionalDependencies:
-      '@mittwald/ext-bridge': 1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@mittwald/ext-bridge': 1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - '@preact/signals-core'
       - preact
 
-  '@mittwald/flow-remote-elements@1.7.4(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)':
+  '@mittwald/flow-remote-elements@1.8.0(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)':
     dependencies:
-      '@mittwald/flow-react-components': 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
-      '@mittwald/flow-remote-core': 1.7.4(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
+      '@mittwald/flow-react-components': 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+      '@mittwald/flow-remote-core': 1.8.0(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
       remeda: 2.59.0
       type-fest: 5.10.0
     transitivePeerDependencies:
@@ -5233,18 +5233,18 @@ snapshots:
       - '@preact/signals-core'
       - preact
 
-  '@mittwald/flow-remote-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
+  '@mittwald/flow-remote-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
-      '@mittwald/flow-react-components': 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
-      '@mittwald/flow-remote-core': 1.7.4(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
-      '@mittwald/flow-remote-elements': 1.7.4(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
+      '@mittwald/flow-react-components': 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+      '@mittwald/flow-remote-core': 1.8.0(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
+      '@mittwald/flow-remote-elements': 1.8.0(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/flow-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(@preact/signals-core@1.14.5)
       '@mittwald/remote-dom-react': 1.2.2-mittwald.10(@preact/signals-core@1.14.5)(react@19.3.1)
       '@types/react': 19.3.3
       react: 19.3.1
       react-error-boundary: 6.1.6(@types/react@19.3.3)(react@19.3.1)
     optionalDependencies:
       '@internationalized/date': 3.12.4
-      '@mittwald/ext-bridge': 1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@mittwald/ext-bridge': 1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-hook-form: 7.92.0(@types/react@19.3.3)(react@19.3.1)
     transitivePeerDependencies:
       - '@babel/runtime'
@@ -5267,9 +5267,9 @@ snapshots:
       - redux
       - supports-color
 
-  '@mittwald/mstudio-ext-react-components@1.7.4(@mittwald/flow-remote-react-components@1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(react@19.3.1)':
+  '@mittwald/mstudio-ext-react-components@1.8.0(@mittwald/flow-remote-react-components@1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))(react@19.3.1)':
     dependencies:
-      '@mittwald/flow-remote-react-components': 1.7.4(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.7.4(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+      '@mittwald/flow-remote-react-components': 1.8.0(@babel/runtime@7.29.14)(@codemirror/autocomplete@6.20.4)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@internationalized/date@3.12.4)(@lezer/javascript@1.5.6)(@lezer/lr@1.4.12)(@mittwald/ext-bridge@1.8.0(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(@preact/signals-core@1.14.5)(codemirror@6.0.2)(debug@4.4.3)(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       '@types/react': 19.3.3
       react: 19.3.1
 
@@ -5297,7 +5297,7 @@ snapshots:
       '@tanstack/react-query': 5.108.4(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
 
-  '@mittwald/react-tunnel@1.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@mittwald/react-tunnel@1.8.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       mobx: 6.16.1
       mobx-react-lite: 4.1.1(mobx@6.16.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -6074,7 +6074,7 @@ snapshots:
 
   '@weissaufschwarz/mitthooks@0.3.1(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)':
     dependencies:
-      '@mittwald/api-client': 4.537.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
+      '@mittwald/api-client': 4.546.0(@mittwald/react-use-promise@4.3.0(axios@1.21.1(debug@4.4.3))(react@19.3.1))(debug@4.4.3)
       '@noble/ed25519': 2.3.0
       zod: 3.25.76
     transitivePeerDependencies:
